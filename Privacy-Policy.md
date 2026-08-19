@@ -1,0 +1,1 @@
+Better Desktop does not collect or transmit any personally identifiable data.
