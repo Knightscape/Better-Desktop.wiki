@@ -98,14 +98,6 @@ Better Desktop translates your natural-hand gestures into mouse and keyboard act
 | Two-hand pinch (hands moving together) | Zoom / magnifier lens |
 | Two-hand gesture (hands apart, moving) | Pan / move the view |
 
-### Magnifier lens
-
-When you pinch and hold, a **circular zoom lens** follows your pointer, showing a 3× zoomed crop of the area under your cursor. This makes precise clicking on small UI elements (tiny buttons, menu items) much easier.
-
-### Cursor rendering
-
-You can choose whether the remote machine draws its own pointer or Better Desktop renders its cursor on top. This toggle lives in the **Mousing settings** panel (opened from the connection bar), not in the connection bar itself.
-
 ---
 
 ## The Connection Bar
