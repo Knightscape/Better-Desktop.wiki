@@ -1,8 +1,6 @@
 # Better Desktop — A Vision Pro native ADR/VNC client
 ## by Cole McDonald
 
----
-
 Better Desktop is a remote desktop (VNC) client for Apple Vision Pro. It connects to any VNC server on your local network — a Mac with Screen Sharing, a Linux machine with TigerVNC or x11vnc, or any other RFB server — and renders that remote desktop as a window in your room, so you can work from wherever you happen to be.
 
 Featured on Macbreak Weekly ep. 1040 1 Sept 2026
