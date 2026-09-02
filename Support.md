@@ -1,1 +1,1 @@
-Support info will go here.
+Please email cole.t.mcdonald@gmail.com with any support questions.  I am an individual developer, but will strive to help resolve any issues as quickly as possible.
